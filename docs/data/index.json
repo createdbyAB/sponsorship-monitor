@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:43:09.517328Z",
+  "updated": "2026-12-09T20:02:07.428474Z",
   "floors": {
     "newEntrant": 33400,
     "general": 41700
@@ -10,6 +10,10 @@
     "cosAssignmentAllowanceDays": 60
   },
   "days": [
+    {
+      "date": "2026-12-09",
+      "count": 615
+    },
     {
       "date": "2026-12-08",
       "count": 655
